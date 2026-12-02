@@ -1,0 +1,8 @@
+Chicken Breast,165,31,0,4
+White Rice,205,4,45,0
+Eggs,140,12,1,10
+Oatmeal,150,5,27,3
+Banana,105,1,27,0
+Greek Yogurt,100,17,6,0
+Peanut Butter,190,8,7,16
+Protein Shake,120,24,3,1
