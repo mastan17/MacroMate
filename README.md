@@ -16,4 +16,4 @@ To start with some sample foods, copy `sample/foods.txt` into the MacroMate fold
 The app saves your data in `foods.txt`, `goal.txt`, and `log.txt` in the same folder.
 
 ## GitHub
-[your GitHub link]
+https://github.com/mastan17/MacroMate
